@@ -3,9 +3,8 @@
 
 require __DIR__ . '/../vendor/autoload.php';
 
-use App\FakeAiService;
-
-$aiService = new FakeAiService();
+// $aiService = new App\FakeAiService();
+$aiService = new App\OllamaAiService();
 
 echo 'Ask anything to AI' . PHP_EOL;
 
